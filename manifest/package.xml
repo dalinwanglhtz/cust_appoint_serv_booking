@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <!-- Sharing Rules per object -->
+    <types>
+        <members>Appointment__c.Share_with_Dispatch_Coordinators</members>
+        <name>SharingCriteriaRule</name>
+    </types>
+    <!-- Org-level Sharing Settings (Sharing.settings) -->
+    <types>
+        <members>Sharing</members>
+        <name>Settings</name>
+    </types>
+    <types>
+        <members>Service_Catalog__c</members>
+        <members>Service_Resource__c</members>
+        <members>Availability_Rule__c</members>
+        <members>Appointment__c</members>
+        <members>Appointment_Allocation__c</members>
+        <name>CustomObject</name>
+    </types>
+    <version>68.0</version>
+</Package>
