@@ -4,6 +4,10 @@
         <members>Dispatch_Coordinators</members>
         <name>Group</name>
     </types>
+    <types>
+        <members>Booking_Dispatch_Staff</members>
+        <name>PermissionSet</name>
+    </types>
     <!-- Sharing Rules per object -->
     <types>
         <members>Appointment__c.Share_with_Dispatch_Coordinators</members>
